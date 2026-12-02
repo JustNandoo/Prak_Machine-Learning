@@ -8,8 +8,8 @@ __pycache__/
 .env
 .env.*
 !.env.example
-arsip/
-hasil_run/
+archieve/
+archieve/hasil_run/
 ~$*
 *.log
 .pytest_cache/

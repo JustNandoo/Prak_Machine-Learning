@@ -21,14 +21,14 @@ Nomor M mengikuti modul pada proyek yang sudah ada. Nama materi mengikuti judul 
 
 | Lokasi | Isi |
 | --- | --- |
-| `laporan/` | Laporan praktikum dengan nama sesuai materi |
-| `pendukung/python/` | Versi Python dari notebook M1-M4 |
-| `pendukung/jalankan_semua.py` | Menjalankan versi Python M1-M4 dan 94 pemeriksaan hasil laprak |
-| `hasil_run/` | Log dan hasil pemeriksaan lokal |
-| `arsip/` | Kode asli, ZIP pengumpulan, dan cadangan sebelum penataan |
-| `.run/` | Konfigurasi Run yang dapat dipakai di PyCharm |
+| `archieve/laporan/` | Laporan praktikum dengan nama sesuai materi |
+| `archieve/pendukung/python/` | Versi Python dari notebook M1-M4 |
+| `archieve/pendukung/jalankan_semua.py` | Menjalankan versi Python M1-M4 dan 94 pemeriksaan hasil laprak |
+| `archieve/hasil_run/` | Log dan hasil pemeriksaan lokal |
+| `archieve/` | Kode asli, ZIP pengumpulan, dan cadangan sebelum penataan |
+| `archieve/.run/` | Konfigurasi Run yang dapat dipakai di PyCharm |
 
-`arsip/`, `hasil_run/`, virtual environment, dan pengaturan pribadi IDE dikecualikan dari Git. Output yang sudah tersimpan di notebook tetap disertakan.
+`archieve/`, `archieve/hasil_run/`, virtual environment, dan pengaturan pribadi IDE dikecualikan dari Git. Output yang sudah tersimpan di notebook tetap disertakan.
 
 ## Menjalankan Notebook
 
@@ -54,7 +54,7 @@ Untuk menjalankan kembali pemeriksaan M1-M4:
 .venv/bin/python pendukung/jalankan_semua.py
 ```
 
-Konfigurasi **Jalankan Semua M1-M4** di PyCharm menjalankan perintah yang sama. Hasil tersimpan di `hasil_run/` dengan nama sesuai materi.
+Konfigurasi **Jalankan Semua M1-M4** di PyCharm menjalankan perintah yang sama. Hasil tersimpan di `archieve/hasil_run/` dengan nama sesuai materi.
 
 ## Catatan Perhitungan
 
