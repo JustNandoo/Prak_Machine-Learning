@@ -1,0 +1,16 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+!.env.example
+arsip/
+hasil_run/
+~$*
+*.log
+.pytest_cache/
+.ruff_cache/
